@@ -22,8 +22,8 @@ Outline:
 * 附錄A  DuoKit網路控制程式庫
 * 附錄B  參考資料
 
-To buy: 
+To buy: http://shop.robotkingdom.com.tw
 
-Tutorial: 
+Tutorial: https://www.slideshare.net/NissinAllelujahnissin/
 
 More projects: http://blog.cavedu.com/?s=7688
